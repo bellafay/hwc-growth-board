@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成长看板 · 华为云开发者成长任务总览</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="dot"></span>
+    <h1>成长看板</h1>
+    <span class="sub">华为云开发者成长任务总览</span>
+  </div>
+  <div class="meta">
+    <span id="updated"></span>
+    <button id="copy" class="ghost">复制今日摘要</button>
+  </div>
+</header>
+
+<section class="cards">
+  <article class="card">
+    <h2>今日</h2>
+    <p class="big"><span id="today-credited">0</span><small>/ <span id="today-cap">0</span> 分</small></p>
+    <p class="hint" id="today-hint"></p>
+  </article>
+  <article class="card">
+    <h2>本周</h2>
+    <p class="big"><span id="week-credited">0</span><small>/ <span id="week-cap">0</span> 分</small></p>
+    <p class="hint" id="week-hint"></p>
+  </article>
+  <article class="card">
+    <h2>本月</h2>
+    <p class="big"><span id="month-credited">0</span><small>/ <span id="month-cap">0</span> 分</small></p>
+    <p class="hint" id="month-hint"></p>
+  </article>
+  <article class="card ring-card">
+    <svg viewBox="0 0 120 120" class="ring" aria-hidden="true">
+      <circle cx="60" cy="60" r="52" class="track"></circle>
+      <circle cx="60" cy="60" r="52" class="bar" id="ring-bar"></circle>
+    </svg>
+    <div class="ring-label">
+      <strong id="ring-pct">0%</strong>
+      <span>今日进度</span>
+    </div>
+  </article>
+</section>
+
+<main id="groups"></main>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
