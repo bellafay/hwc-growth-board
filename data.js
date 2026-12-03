@@ -11,7 +11,7 @@ window.BOARD_DATA = {
     {id: "astar",       name: "Star 开源项目 Agent 代码仓",       cycle: "weekly",  points: 50,  status: "credited",     note: "11-30 每周 Star 到账 +50"},
     {id: "issue",       name: "给华为云开源项目提 Issue",          cycle: "weekly",  points: 60,  status: "credited",     note: "11-30 每周 Issue 到账 +60"},
     {id: "build",       name: "完成一次开源社区实际开发实践",       cycle: "weekly",  points: 100, status: "credited",     note: "11-30 每周实践到账 +100"},
-    {id: "gallery",     name: "发布作品到开发者作品展览馆",         cycle: "monthly", points: 200, status: "pending",     note: "12 月作品已提交，等待积分到账"},
+    {id: "gallery",     name: "发布作品到开发者作品展览馆",         cycle: "monthly", points: 200, status: "credited",     note: "12 月作品 18:55 发布到账 +200"},
     {id: "grape",       name: "Star 开源项目 Grape 代码仓",       cycle: "once",    points: 50,  status: "credited", note: "一次性"}
   ],
   cycleLabel: {daily: "每日", weekly: "每周", monthly: "每月", once: "一次性"},
