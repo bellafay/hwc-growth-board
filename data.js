@@ -8,9 +8,9 @@ window.BOARD_DATA = {
     {id: "devspace",    name: "体验一次免费 AI DevSpace",        cycle: "daily",   points: 30,  status: "pending",  note: "已真发问并拿到回复，卡片仍 0/1"},
     {id: "harmony",     name: "每日浏览一个鸿蒙案例",             cycle: "daily",   points: 10,  status: "credited", note: "45 秒停留后到账"},
     {id: "hstar",       name: "Star 开通任务指定的鸿蒙代码仓",     cycle: "daily",   points: 30,  status: "credited", note: "Star 602 → 603，到账 +30"},
-    {id: "astar",       name: "Star 开源项目 Agent 代码仓",       cycle: "weekly",  points: 50,  status: "todo",     note: ""},
-    {id: "issue",       name: "给华为云开源项目提 Issue",          cycle: "weekly",  points: 60,  status: "todo",     note: "需真问题 + 可复现证据"},
-    {id: "build",       name: "完成一次开源社区实际开发实践",       cycle: "weekly",  points: 100, status: "todo",     note: "一次真实开发，非只读"},
+    {id: "astar",       name: "Star 开源项目 Agent 代码仓",       cycle: "weekly",  points: 50,  status: "credited",     note: "11-30 每周 Star 到账 +50"},
+    {id: "issue",       name: "给华为云开源项目提 Issue",          cycle: "weekly",  points: 60,  status: "credited",     note: "11-30 每周 Issue 到账 +60"},
+    {id: "build",       name: "完成一次开源社区实际开发实践",       cycle: "weekly",  points: 100, status: "credited",     note: "11-30 每周实践到账 +100"},
     {id: "gallery",     name: "发布作品到开发者作品展览馆",         cycle: "monthly", points: 200, status: "pending",     note: "12 月作品已提交，等待积分到账"},
     {id: "grape",       name: "Star 开源项目 Grape 代码仓",       cycle: "once",    points: 50,  status: "credited", note: "一次性"}
   ],
